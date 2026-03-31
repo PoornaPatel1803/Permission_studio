@@ -93,6 +93,80 @@
 	}
 }
 
+.ps-expand-row {
+  background: #f9fafb;
+}
+
+.ps-expand-content {
+  padding: 16px;
+}
+
+.ps-role-block {
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  background: white;
+}
+
+.ps-role-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.ps-role-perms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ps-perm-item {
+  font-size: 12px;
+}
+
+.ps-expand-row-inner {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.ps-expand-inner-row {
+  background: #fafafa;
+}
+
+.ps-expand-inner-row .ps-cell {
+  text-align: center;
+}
+
+.ps-expand-inner-row td {
+  border-top: none;
+}
+
+.ps-expand-role {
+  display: flex;
+  gap: 6px;
+}
+
+.ps-expand-perms {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  align-items: center;
+}
+
+.ps-perm-checkbox {
+  display: flex;
+  justify-content: center;
+}
+
+.ps-perm-disabled {
+  text-align: center;
+  color: #ccc;
+  font-size: 14px;
+}
+
 // Badges
 .ps-badge {
 	display: inline-block;
@@ -105,6 +179,23 @@
 	color: var(--ps-text);
 	white-space: nowrap;
 }
+.ps-roles-list .ps-badge {
+	cursor: pointer;
+	user-select: none;
+	transition: all 0.2s ease;
+}
+
+.ps-roles-list .ps-badge:hover {
+	background: var(--ps-bg);
+	border-color: var(--ps-blue);
+}
+
+.ps-roles-list .ps-badge.active {
+	background: var(--ps-blue);
+	color: #fff;
+	border-color: var(--ps-blue);
+}
+
 .ps-badge-custom { background: #fff3cd; border-color: #ffc107; color: #856404; }
 .ps-badge-default { background: #d1ecf1; border-color: #17a2b8; color: #0c5460; }
 .ps-badge-owner { background: #fff3cd; border-color: var(--ps-amber); color: #856404; font-size: 10px; }
@@ -361,6 +452,38 @@
 		.ps-skel-wide { flex: 0 0 200px; }
 		.ps-skel-sm { flex: 0 0 40px; }
 	}
+}
+
+// Actions column
+.ps-col-actions {
+	width: 48px;
+	text-align: center;
+}
+
+.ps-action-btn {
+	border: none;
+	background: transparent;
+	cursor: pointer;
+	padding: 6px;
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: auto;
+}
+
+.ps-action-btn:hover {
+	background: #f1f5f9;
+}
+
+.ps-ellipsis {
+	font-size: 18px;
+	line-height: 1;
+	color: #6b7280;
+}
+
+.ps-action-btn:hover .ps-ellipsis {
+	color: #111827;
 }
 
 @keyframes ps-shimmer {

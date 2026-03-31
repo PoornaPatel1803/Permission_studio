@@ -23,6 +23,7 @@ export const PERM_ICONS = {
 	deny: "\u2717",   // x mark
 	cond: "\u25D0",   // half circle
 	na: "\u2014",     // em dash
+    option: "\u22EE"  // vertical ellipsis
 };
 
 export function esc(str) {
